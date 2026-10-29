@@ -44,14 +44,14 @@ L'éditeur visuel de **HALO Light Card** intègre l'ensemble des réglages ergon
 1. **Sélecteur d'Entité** : Filtre automatiquement les entités du domaine `light.*` ainsi que les groupes d'éclairages déclarés sur l'instance.
 2. **Nom Personnalisé** : Permet d'abréger ou de renommer le libellé de la tuile (ex. *"Lumières TV"* ou *"Chevet"*).
 3. **Icône Personnalisée** : Sélecteur visuel Material Design Icons (`mdi:...`).
-4. **Teinte réelle de l'ampoule (`use_light_color`)** : Switch interactif permettant de répercuter dynamiquement la couleur RVB ou la température Kelvin de l'ampoule sur le halo et le badge.
-5. **Entité de Thème (`theme_entity`)** : Sélecteur d'un helper `input_select` (par défaut `input_select.couleur_theme_eclairages`) pour répercuter instantanément la palette globale.
-6. **Couleurs Personnalisées (Allumé / Éteint)** : Roues chromatiques 2D haute précision pour surcharger manuellement les couleurs d'accentuation.
-7. **Micro-contrôles et Jauge** : Toggles visuels pour afficher ou masquer :
-   - La jauge horizontale de luminosité.
-   - Le bouton cycle luminosité (`%`).
-   - Le bouton cycle température (`K`).
-   - Le bouton Power (`On/Off`).
+4. **Entité dédiée pour le bouton Power (`sub_toggle_entity`)** : Permet d'assigner une entité spécifique (ex. commutateur maître ou prise) au sous-bouton Power sans changer l'entité de la tuile.
+5. **Teinte réelle de l'ampoule (`use_light_color`)** : Switch interactif permettant de répercuter dynamiquement la couleur RVB ou la température Kelvin de l'ampoule sur le halo et le badge.
+6. **Entité de Thème (`theme_entity`)** : Sélecteur d'un helper `input_select` (par défaut `input_select.couleur_theme_eclairages`) pour répercuter instantanément la palette globale.
+7. **Couleurs Personnalisées (Allumé / Éteint)** : Roues chromatiques 2D haute précision pour surcharger manuellement les couleurs d'accentuation.
+8. **Sous-boutons interactifs** : Toggles visuels pour afficher ou masquer :
+   - Le sous-bouton cycle luminosité (`%`).
+   - Le sous-bouton cycle température (`K`).
+   - Le sous-bouton Power (`On/Off`).
 
 ---
 
