@@ -3,7 +3,7 @@
 **HALO Button Card** is an advanced open-source card suite for [Home Assistant](https://www.home-assistant.io/), crafted with a refined **Liquid Glass / HOLM** aesthetic, dynamic ambient halos, and zero YAML requirement.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MilesTEG1/HALO-Button-Card/main/docs/screenshots/01-hero-dashboard-volets.png" alt="HALO Button Card Dashboard" width="100%"/>
+  <img src="screenshots/01-hero-dashboard-volets.png" alt="HALO Button Card Dashboard" width="100%"/>
 </p>
 
 ---
@@ -16,7 +16,7 @@ The suite is engineered around three core pillars :
 3. **Turnkey No-YAML Experience** : Full visual form editor (`<ha-form>`) integration, including native entity filtering and high-precision 2D RGB color wheel.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MilesTEG1/HALO-Button-Card/main/docs/screenshots/10-mobile-view-volets.png" alt="HALO Button Card Mobile View" width="55%"/>
+  <img src="screenshots/10-mobile-view-volets.png" alt="HALO Button Card Mobile View" width="55%"/>
 </p>
 
 ---
@@ -25,10 +25,10 @@ The suite is engineered around three core pillars :
 
 | State | Status | Sample Glow | Preview |
 | :--- | :--- | :---: | :---: |
-| **Closed** | Position `0%` | `#e2e8f0` | <img src="https://raw.githubusercontent.com/MilesTEG1/HALO-Button-Card/main/docs/screenshots/02-state-closed.png" alt="Volet Fermé" width="240"/> |
-| **Open** | Position `100%` | `#6ad2e6` | <img src="https://raw.githubusercontent.com/MilesTEG1/HALO-Button-Card/main/docs/screenshots/03-state-open.png" alt="Volet Ouvert" width="240"/> |
-| **Partial** | Position `1% - 99%` | `#d4fb78` | <img src="https://raw.githubusercontent.com/MilesTEG1/HALO-Button-Card/main/docs/screenshots/04-state-partial.png" alt="Volet Partiel" width="240"/> |
-| **Moving** | Traveling up / down | `#f59e0b` | <img src="https://raw.githubusercontent.com/MilesTEG1/HALO-Button-Card/main/docs/screenshots/05-state-moving.png" alt="Volet en Mouvement" width="240"/> |
+| **Closed** | Position `0%` | `#e2e8f0` | <img src="screenshots/02-state-closed.png" alt="Volet Fermé" width="240"/> |
+| **Open** | Position `100%` | `#6ad2e6` | <img src="screenshots/03-state-open.png" alt="Volet Ouvert" width="240"/> |
+| **Partial** | Position `1% - 99%` | `#d4fb78` | <img src="screenshots/04-state-partial.png" alt="Volet Partiel" width="240"/> |
+| **Moving** | Traveling up / down | `#f59e0b` | <img src="screenshots/05-state-moving.png" alt="Volet en Mouvement" width="240"/> |
 
 ---
 

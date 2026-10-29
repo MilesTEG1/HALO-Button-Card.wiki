@@ -22,7 +22,7 @@ Les composants de la suite s'enregistrent dès leur initialisation dans l'objet 
 Lors de l'ajout d'une carte dans un tableau de bord, elles apparaissent immédiatement dans la liste des cartes avec leurs vignettes d'aperçu :
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MilesTEG1/HALO-Button-Card/main/docs/screenshots/09-card-picker-discovery.png" alt="Découverte des cartes HALO dans Lovelace" width="90%"/>
+  <img src="screenshots/09-card-picker-discovery.png" alt="Découverte des cartes HALO dans Lovelace" width="90%"/>
 </p>
 
 Il suffit de sélectionner la carte souhaitée pour ouvrir instantanément son formulaire visuel pré-rempli.
@@ -34,7 +34,7 @@ Il suffit de sélectionner la carte souhaitée pour ouvrir instantanément son f
 L'éditeur visuel s'ouvre d'un simple clic sur **Modifier la carte** :
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MilesTEG1/HALO-Button-Card/main/docs/screenshots/06-editor-cover-card-general.png" alt="Éditeur de la carte Volet" width="75%"/>
+  <img src="screenshots/06-editor-cover-card-general.png" alt="Éditeur de la carte Volet" width="75%"/>
 </p>
 
 ### Champs configurables :
@@ -53,7 +53,7 @@ L'éditeur visuel s'ouvre d'un simple clic sur **Modifier la carte** :
 En cliquant sur n'importe quelle pastille de couleur dans l'éditeur, Home Assistant ouvre sa boîte de dialogue native haute précision :
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MilesTEG1/HALO-Button-Card/main/docs/screenshots/07-editor-cover-color-wheel.png" alt="Dialogue de la roue chromatique 2D" width="70%"/>
+  <img src="screenshots/07-editor-cover-color-wheel.png" alt="Dialogue de la roue chromatique 2D" width="70%"/>
 </p>
 
 ### Caractéristiques du sélecteur :
@@ -70,7 +70,7 @@ En cliquant sur n'importe quelle pastille de couleur dans l'éditeur, Home Assis
 Le séparateur de section dispose également de son propre formulaire visuel dédié :
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MilesTEG1/HALO-Button-Card/main/docs/screenshots/08-editor-separator-card.png" alt="Éditeur du séparateur de section" width="75%"/>
+  <img src="screenshots/08-editor-separator-card.png" alt="Éditeur du séparateur de section" width="75%"/>
 </p>
 
 - **Titre de la section** : Libellé affiché en typographie blanche givrée semi-grasse.
@@ -85,7 +85,7 @@ Le séparateur de section dispose également de son propre formulaire visuel dé
 Toutes les cartes sont conçues selon les standards d'ergonomie mobile de Home Assistant :
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MilesTEG1/HALO-Button-Card/main/docs/screenshots/10-mobile-view-volets.png" alt="Rendu mobile sur smartphone" width="60%"/>
+  <img src="screenshots/10-mobile-view-volets.png" alt="Rendu mobile sur smartphone" width="60%"/>
 </p>
 
 - **Hauteur normalisée de 68 px** : Encombrement rigoureusement calibré éliminant tout clignotement ou décalage de mise en page (*layout shift*).
