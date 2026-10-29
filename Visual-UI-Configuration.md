@@ -7,7 +7,7 @@ La suite **HALO Button Card** est conçue pour l'ère moderne de Home Assistant 
 Chaque composant expose la méthode officielle :
 ```typescript
 public static getConfigElement(): HTMLElement {
-  return document.createElement('halo-cover-card-editor');
+  return document.createElement('halo-light-card-editor');
 }
 ```
 
@@ -20,6 +20,9 @@ Grâce à cette intégration standard, les cartes bénéficient du moteur offici
 Les composants de la suite s'enregistrent dès leur initialisation dans l'objet global `window.customCards` avec le drapeau `preview: true`. 
 
 Lors de l'ajout d'une carte dans un tableau de bord, elles apparaissent immédiatement dans la liste des cartes avec leurs vignettes d'aperçu :
+- **`HALO Cover Card`** : Carte pour volets roulants et groupes de volets.
+- **`HALO Light Card`** : Carte unifiée pour éclairages, variateurs et groupes de lampes.
+- **`HALO Separator Card`** : Séparateur épuré de sections avec ligne néon.
 
 <p align="center">
   <img src="screenshots/09-card-picker-discovery.png" alt="Découverte des cartes HALO dans Lovelace" width="90%"/>
@@ -29,7 +32,30 @@ Il suffit de sélectionner la carte souhaitée pour ouvrir instantanément son f
 
 ---
 
-## 3. L'Éditeur de la Carte Volet (`halo-cover-card`)
+## 3. L'Éditeur de la Carte Éclairage (`halo-light-card`)
+
+L'éditeur visuel de **HALO Light Card** intègre l'ensemble des réglages ergonomiques dans un formulaire clair et structuré :
+
+<p align="center">
+  <img src="screenshots/14-editor-light-card.png" alt="Éditeur de la carte Éclairage" width="80%"/>
+</p>
+
+### Champs configurables :
+1. **Sélecteur d'Entité** : Filtre automatiquement les entités du domaine `light.*` ainsi que les groupes d'éclairages déclarés sur l'instance.
+2. **Nom Personnalisé** : Permet d'abréger ou de renommer le libellé de la tuile (ex. *"Lumières TV"* ou *"Chevet"*).
+3. **Icône Personnalisée** : Sélecteur visuel Material Design Icons (`mdi:...`).
+4. **Teinte réelle de l'ampoule (`use_light_color`)** : Switch interactif permettant de répercuter dynamiquement la couleur RVB ou la température Kelvin de l'ampoule sur le halo et le badge.
+5. **Entité de Thème (`theme_entity`)** : Sélecteur d'un helper `input_select` (par défaut `input_select.couleur_theme_eclairages`) pour répercuter instantanément la palette globale.
+6. **Couleurs Personnalisées (Allumé / Éteint)** : Roues chromatiques 2D haute précision pour surcharger manuellement les couleurs d'accentuation.
+7. **Micro-contrôles et Jauge** : Toggles visuels pour afficher ou masquer :
+   - La jauge horizontale de luminosité.
+   - Le bouton cycle luminosité (`%`).
+   - Le bouton cycle température (`K`).
+   - Le bouton Power (`On/Off`).
+
+---
+
+## 4. L'Éditeur de la Carte Volet (`halo-cover-card`)
 
 L'éditeur visuel s'ouvre d'un simple clic sur **Modifier la carte** :
 
@@ -38,8 +64,8 @@ L'éditeur visuel s'ouvre d'un simple clic sur **Modifier la carte** :
 </p>
 
 ### Champs configurables :
-1. **Sélecteur d'Entité** : Filtre automatiquement les entités du domaine `cover.*` ainsi que les groupes de volets déclarés sur l'instance.
-2. **Nom Personnalisé** : Permet d'abréger ou de renommer le libellé de la tuile (ex. remplacer *"Volet roulant Baie Vitrée Salon"* par *"Baie Vitrée"*).
+1. **Sélecteur d'Entité** : Filtre automatiquement les entités du domaine `cover.*` ainsi que les groupes de volets.
+2. **Nom Personnalisé** : Permet d'abréger ou de renommer le libellé de la tuile.
 3. **Palette des 4 États Réactifs** :
    - **Couleur Fermé** (Défaut : `#FFB69C` — exemple banc d'essai : `#e2e8f0`)
    - **Couleur Ouvert** (Défaut : `#96E1FF` — exemple banc d'essai : `#6ad2e6`)
@@ -48,7 +74,7 @@ L'éditeur visuel s'ouvre d'un simple clic sur **Modifier la carte** :
 
 ---
 
-## 4. La Roue Chromatique 2D et Canaux RVB
+## 5. La Roue Chromatique 2D et Canaux RVB
 
 En cliquant sur n'importe quelle pastille de couleur dans l'éditeur, Home Assistant ouvre sa boîte de dialogue native haute précision :
 
@@ -65,7 +91,7 @@ En cliquant sur n'importe quelle pastille de couleur dans l'éditeur, Home Assis
 
 ---
 
-## 5. L'Éditeur du Séparateur (`halo-separator-card`)
+## 6. L'Éditeur du Séparateur (`halo-separator-card`)
 
 Le séparateur de section dispose également de son propre formulaire visuel dédié :
 
@@ -80,7 +106,7 @@ Le séparateur de section dispose également de son propre formulaire visuel dé
 
 ---
 
-## 6. Rendu Responsive & Expérience Mobile
+## 7. Rendu Responsive & Expérience Mobile
 
 Toutes les cartes sont conçues selon les standards d'ergonomie mobile de Home Assistant :
 
@@ -89,5 +115,5 @@ Toutes les cartes sont conçues selon les standards d'ergonomie mobile de Home A
 </p>
 
 - **Hauteur normalisée de 68 px** : Encombrement rigoureusement calibré éliminant tout clignotement ou décalage de mise en page (*layout shift*).
-- **Zones tactiles distinctes** : Boutons de commande Descendre, Arrêter et Monter généreusement dimensionnés pour un usage fluide à une main.
+- **Zones tactiles distinctes** : Micro-boutons de commande généreusement dimensionnés pour un usage fluide à une main.
 - **Glassmorphism haute visibilité** : Flou d'arrière-plan givré et halo lumineux garantissant une lisibilité optimale sur les écrans OLED.
