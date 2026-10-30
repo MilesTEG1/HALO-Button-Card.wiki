@@ -1,119 +1,105 @@
-# 🎨 Guide de Configuration No-YAML (<ha-form>)
+<p align="right">
+  <a href="Configuration-Graphique-UI">🇫🇷 Voir la version française</a> | <b>🇬🇧 English</b>
+</p>
 
-## 1. Philosophie Zéro YAML
+# 🎨 Visual UI Configuration Guide (<ha-form> & Zero YAML)
 
-La suite **HALO Button Card** est conçue pour l'ère moderne de Home Assistant où la configuration doit être accessible directement depuis l'interface visuelle, sans obligation d'écrire ou de copier-coller des blocs de code YAML complexes.
+The **HALO Button Card** suite is crafted for the modern era of Home Assistant, where customizing dashboard cards should be intuitive, fast, and accessible directly through the web interface without writing or copy-pasting complex YAML chunks.
 
-Chaque composant expose la méthode officielle :
-```typescript
-public static getConfigElement(): HTMLElement {
-  return document.createElement('halo-light-card-editor');
-}
-```
+Every component in the suite integrates a native visual configuration form powered by Home Assistant's official `<ha-form>` engine.
 
-Grâce à cette intégration standard, les cartes bénéficient du moteur officiel `<ha-form>` de Home Assistant, garantissant une intégration graphique native, réactive et pérenne.
+<p align="center">
+  <img src="screenshots/23-card-picker-discovery-all-cards.png" alt="Home Assistant Card Picker with HALO Suite" width="90%"/>
+</p>
 
 ---
 
-## 2. Découverte Native dans Lovelace (Card Picker)
+## 🔍 1. Native Card Picker Discovery
 
-Les composants de la suite s'enregistrent dès leur initialisation dans l'objet global `window.customCards` avec le drapeau `preview: true`. 
+Upon registration, all components advertise themselves in `window.customCards` with `preview: true`.
 
-Lors de l'ajout d'une carte dans un tableau de bord, elles apparaissent immédiatement dans la liste des cartes avec leurs vignettes d'aperçu :
-- **`HALO Cover Card`** : Carte pour volets roulants et groupes de volets.
-- **`HALO Light Card`** : Carte unifiée pour éclairages, variateurs et groupes de lampes.
-- **`HALO Separator Card`** : Séparateur épuré de sections avec ligne néon.
+When clicking **Add Card** in any Lovelace dashboard, HALO cards appear immediately with their visual preview thumbnails:
+- **`HALO Cover Card`**: Smart controller for roller shutters and cover groups.
+- **`HALO Light Card`**: Unified lighting tile for dimmers, RGB bulbs, and light groups.
+- **`HALO Button Card`**: Universal multi-purpose button in horizontal or vertical layouts.
+- **`HALO Separator Card`**: Sleek section divider with neon trace and collapsible accordion.
+- **`HALO Cover Color Card`**: Turnkey 2×2 matrix to configure 4 shutter state colors.
+- **`HALO Palette Card`**: Interactive 2×8 swatch grid for the 16 official HOLM shades.
 
 <p align="center">
-  <img src="screenshots/09-card-picker-discovery.png" alt="Découverte des cartes HALO dans Lovelace" width="90%"/>
+  <img src="screenshots/09-card-picker-discovery.png" alt="HALO Card Discovery in Lovelace" width="90%"/>
 </p>
 
-Il suffit de sélectionner la carte souhaitée pour ouvrir instantanément son formulaire visuel pré-rempli.
+Simply click on the desired tile to open its visual form pre-filled with sensible defaults and local entities.
 
 ---
 
-## 3. L'Éditeur de la Carte Éclairage (`halo-light-card`)
+## 🎛️ 2. Cover Card Editor & High-Precision 2D Color Wheel
 
-L'éditeur visuel de **HALO Light Card** intègre l'ensemble des réglages ergonomiques dans un formulaire clair et structuré :
+The visual editor for **HALO Cover Card** puts all controls at your fingertips:
 
 <p align="center">
-  <img src="screenshots/14-editor-light-card.png" alt="Éditeur de la carte Éclairage" width="80%"/>
+  <img src="screenshots/06-editor-cover-card-general.png" alt="Cover Card Editor" width="48%"/>
+  &nbsp;
+  <img src="screenshots/07-editor-cover-color-wheel.png" alt="2D Color Wheel Dialog" width="48%"/>
 </p>
 
-### Champs configurables :
-1. **Sélecteur d'Entité** : Filtre automatiquement les entités du domaine `light.*` ainsi que les groupes d'éclairages déclarés sur l'instance.
-2. **Nom Personnalisé** : Permet d'abréger ou de renommer le libellé de la tuile (ex. *"Lumières TV"* ou *"Chevet"*).
-3. **Icône Personnalisée** : Sélecteur visuel Material Design Icons (`mdi:...`).
-4. **Entité dédiée pour le bouton Power (`sub_toggle_entity`)** : Permet d'assigner une entité spécifique (ex. commutateur maître ou prise) au sous-bouton Power sans changer l'entité de la tuile.
-5. **Teinte réelle de l'ampoule (`use_light_color`)** : Switch interactif permettant de répercuter dynamiquement la couleur RVB ou la température Kelvin de l'ampoule sur le halo et le badge.
-6. **Entité de Thème (`theme_entity`)** : Sélecteur d'un helper `input_select` (par défaut `input_select.couleur_theme_eclairages`) pour répercuter instantanément la palette globale.
-7. **Couleurs Personnalisées (Allumé / Éteint)** : Roues chromatiques 2D haute précision pour surcharger manuellement les couleurs d'accentuation.
-8. **Sous-boutons interactifs** : Toggles visuels pour afficher ou masquer :
-   - Le sous-bouton cycle luminosité (`%`).
-   - Le sous-bouton cycle température (`K`).
-   - Le sous-bouton Power (`On/Off`).
+### Key GUI Features:
+- **Filtered Entity Autocomplete**: Dropdown automatically constrained to `cover.*` entities and groups.
+- **Custom Display Name**: Override technical IDs with clean frosted titles.
+- **High-Precision 2D Color Wheel**:
+  - Click any color preview square to open Home Assistant's native picker dialog.
+  - Interactively drag across the 2D saturation/hue spectrum.
+  - Adjust light intensity via the bottom slider.
+  - Directly enter hex color codes (`#26c6da`) or tweak individual RGB channels (0 to 255).
 
 ---
 
-## 4. L'Éditeur de la Carte Volet (`halo-cover-card`)
+## 💡 3. Light Card Editor (`halo-light-card`)
 
-L'éditeur visuel s'ouvre d'un simple clic sur **Modifier la carte** :
+The visual editor for **HALO Light Card** centralizes all ergonomic switches in a clean form:
 
 <p align="center">
-  <img src="screenshots/06-editor-cover-card-general.png" alt="Éditeur de la carte Volet" width="75%"/>
+  <img src="screenshots/14-editor-light-card.png" alt="Light Card Editor" width="80%"/>
 </p>
 
-### Champs configurables :
-1. **Sélecteur d'Entité** : Filtre automatiquement les entités du domaine `cover.*` ainsi que les groupes de volets.
-2. **Nom Personnalisé** : Permet d'abréger ou de renommer le libellé de la tuile.
-3. **Palette des 4 États Réactifs** :
-   - **Couleur Fermé** (Défaut : `#FFB69C` — exemple banc d'essai : `#e2e8f0`)
-   - **Couleur Ouvert** (Défaut : `#96E1FF` — exemple banc d'essai : `#6ad2e6`)
-   - **Couleur Partiel** (Défaut : `#38bdf8` — exemple banc d'essai : `#d4fb78`)
-   - **Couleur Mouvement** (Défaut : `#f59e0b` — actif en montée/descente)
+- **Automatic domain filtering** on `light.*` entities.
+- **One-click toggle switches**:
+  - `use_light_color`: Dynamic halo mirroring of real bulb RGB/Kelvin values.
+  - `show_slider`: Toggle interactive Liquid Glass brightness bar.
+  - `show_brightness_btn`: Enable rapid brightness stepping (33% ➔ 67% ➔ 100%).
+  - `show_temp_btn`: Enable rapid Kelvin stepping (2700K ➔ 4000K ➔ 5500K).
+  - `show_power_btn`: Enable instant power toggle.
 
 ---
 
-## 5. La Roue Chromatique 2D et Canaux RVB
-
-En cliquant sur n'importe quelle pastille de couleur dans l'éditeur, Home Assistant ouvre sa boîte de dialogue native haute précision :
+## 🔲 4. Universal Button Card Editor (`halo-button-card`)
 
 <p align="center">
-  <img src="screenshots/07-editor-cover-color-wheel.png" alt="Dialogue de la roue chromatique 2D" width="70%"/>
+  <img src="screenshots/20-editor-button-card.png" alt="Button Card Editor" width="80%"/>
 </p>
 
-### Caractéristiques du sélecteur :
-- **Roue 2D interactive** : Déplacement fluide du curseur sur l'ensemble du cercle chromatique et de la saturation.
-- **Curseur de luminosité** : Ajustement d'intensité lumineuse de 0 à 100 %.
-- **Canaux primaires RVB** : Saisie numérique directe pour le Rouge, le Vert et le Bleu (0 à 255).
-- **Champ Hexadécimal** : Possibilité de coller directement un code couleur `#RRGGBB`.
-- Le composant convertit automatiquement les tableaux `[r, g, b]` en chaînes hexadécimales standardisées dans la configuration.
+- **Layout Selector**: Switch seamlessly between `horizontal` (wide banner) and `vertical` (square ambient tile).
+- **Tactile Action Assignment**: Select action types (*call-service*, *toggle*, *more-info*, *navigate*).
+- **Split Icon Action**: Configure distinct tap actions for the square icon container.
 
 ---
 
-## 6. L'Éditeur du Séparateur (`halo-separator-card`)
-
-Le séparateur de section dispose également de son propre formulaire visuel dédié :
+## 📑 5. Section Separator Editor (`halo-separator-card`)
 
 <p align="center">
-  <img src="screenshots/08-editor-separator-card.png" alt="Éditeur du séparateur de section" width="75%"/>
+  <img src="screenshots/17-editor-separator-with-or-badge.png" alt="Separator Card Editor" width="80%"/>
 </p>
 
-- **Titre de la section** : Libellé affiché en typographie blanche givrée semi-grasse.
-- **Sélecteur d'Icône** : Moteur de recherche visuel officiel Material Design Icons (`mdi:...`).
-- **Couleur d'accentuation** : Sélecteur visuel `color_rgb` pour colorer l'icône et la ligne néon en dégradé continu.
-- **Entité sélecteur de thème** : Menu déroulant filtré sur le domaine `input_select` pour synchroniser dynamiquement la section avec un thème de vue global.
+- **Interactive MDI Icon Lookup**: Instant icon preview as you search.
+- **Neon Color Selection**: Pick the gradient accent line color via 2D wheel or HOLM presets.
+- **Accordion Configuration**: Toggle collapsible drawer mode, set button labels (*Hide* / *Show*), and bind an `input_boolean` helper.
 
 ---
 
-## 7. Rendu Responsive & Expérience Mobile
+## 🔄 6. Bi-Directional YAML Code Editor
 
-Toutes les cartes sont conçues selon les standards d'ergonomie mobile de Home Assistant :
-
-<p align="center">
-  <img src="screenshots/10-mobile-view-volets.png" alt="Rendu mobile sur smartphone" width="60%"/>
-</p>
-
-- **Hauteur normalisée de 68 px** : Encombrement rigoureusement calibré éliminant tout clignotement ou décalage de mise en page (*layout shift*).
-- **Zones tactiles distinctes** : Micro-boutons de commande généreusement dimensionnés pour un usage fluide à une main.
-- **Glassmorphism haute visibilité** : Flou d'arrière-plan givré et halo lumineux garantissant une lisibilité optimale sur les écrans OLED.
+For advanced users who prefer versioning, auditing, or batch copy-pasting:
+- Click **Show Code Editor** at the bottom of any visual editor.
+- View clean, indented YAML without unnecessary metadata.
+- Modifying YAML and switching back to **Show Visual Editor** immediately updates the GUI form with zero desynchronization.

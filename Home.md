@@ -1,75 +1,131 @@
-# 🏠 Welcome to the HALO Button Card Wiki
+<p align="right">
+  <b>🇫🇷 Français</b> | <a href="Home-EN">🇬🇧 English</a>
+</p>
 
-**HALO Button Card** is an advanced open-source card suite for [Home Assistant](https://www.home-assistant.io/), crafted with a refined **Liquid Glass / HOLM** aesthetic, dynamic ambient halos, and zero YAML requirement.
+# 🏠 Bienvenue sur le Wiki de HALO Button Card
+
+**HALO Button Card** est une suite complète de cartes Lovelace clé en main et open-source pour [Home Assistant](https://www.home-assistant.io/). Conçue selon les standards d'excellence du **Design System HOLM (*Liquid Glass*)**, elle allie le raffinement du glassmorphism translucide à des bordures lumineuses dynamiques réactives à l'état physique de vos équipements domotiques (**HALO**).
 
 <p align="center">
-  <img src="screenshots/01-hero-dashboard-volets.png" alt="HALO Button Card Dashboard" width="100%"/>
+  <img src="screenshots/01-hero-dashboard-volets.png" alt="HALO Button Card — Tableau de bord Liquid Glass" width="100%"/>
 </p>
 
 ---
 
-## 💎 Visual Experience & Design Principles
+## 💎 Principes Visuels & Philosophie HOLM
 
-The suite is engineered around four core pillars :
-1. **Liquid Glass Elegance** : Frosted glassmorphism backdrop blur (`16px saturate(180%)`), deep obsidian gradients, and delicate specular borders.
-2. **Calibrated Height (68 px)** : Universal, constant 68 px footprint shared by `halo-cover-card` and `halo-light-card` for pixel-perfect vertical alignment in `sections` and `grid` layouts.
-3. **State-Reactive Ambient Halos** : Instant visual feedback through dynamic 3-stage colored glowing borders reflecting real-time physical device states (positions, RGB colors, Kelvin temperatures).
-4. **Turnkey No-YAML Experience** : Full visual form editor (`<ha-form>`) integration, including native entity filtering, 2D RGB color wheel, and direct toggle switches.
+La suite HALO s'articule autour de 5 piliers fondamentaux :
+
+1. **Esthétique Liquid Glass (Glassmorphism Moderne)** :
+   - Fond translucide sombre à triple couche avec filtre optique `backdrop-filter: blur(16px) saturate(180%)`.
+   - Dégradés sombres d'obsidienne (`linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.01))`).
+   - Liseré spéculaire ultra-fin simulant le biseau d'un verre poli.
+
+2. **Hauteur Calibrée Universelle (68 px)** :
+   - Les cartes `halo-cover-card` et `halo-light-card` partagent un encombrement vertical fixe et rigoureux de **68 px**.
+   - Élimination absolue des sauts d'affichage (*layout shifts*) lors du chargement des tableaux de bord.
+   - Alignement parfait en grille 2 ou 3 colonnes (`grid` ou `sections` Lovelace).
+
+3. **Halos Lumineux Dynamiques à 3 Niveaux** :
+   - Diffusion d'un rayonnement ambiant réactif : lueur périphérique diffuse, trait néon interne intense et reflet spéculaire de surface.
+   - Variation instantanée selon l'état des appareils : position du volet (fermé, ouvert, partiel, en mouvement), ou couleur réelle de l'ampoule (palette RGB ou température Kelvin).
+
+4. **Éditeurs Visuels Intégrés (Zéro YAML Requis)** :
+   - Chaque composant embarque son éditeur graphique officiel `<ha-form>`.
+   - Sélection assistée des entités avec filtrage par domaine, recherche d'icônes Material Design Icons (MDI) et **Roue Chromatique 2D haute précision** avec code hexadécimal et canaux RVB.
+   - Les utilisateurs avancés conservent une totale liberté de personnalisation déclarative en YAML.
+
+5. **Architecture en DOM Persistant (Haute Performance)** :
+   - Contrairement aux cartes réécrivant leur `innerHTML` à chaque rafraîchissement d'état, HALO instancie son DOM une seule fois et met à jour uniquement les attributs modifiés.
+   - Zéro clignotement d'icônes SVG, fluidité constante à 60 FPS et garantie de 100 % des clics tactiles sur mobile.
+
+---
+
+## 📱 Ergonomie Tactile & Affichage Mobile
+
+Conçue dès l'origine pour une manipulation intuitive sur smartphone, tablette et écran mural tactile :
 
 <p align="center">
-  <img src="screenshots/10-mobile-view-volets.png" alt="HALO Button Card Mobile View" width="55%"/>
+  <img src="screenshots/10-mobile-view-volets.png" alt="Aperçu mobile HALO Button Card" width="55%"/>
+</p>
+
+- **Zones tactiles calibrées** : Micro-boutons de commande (40×40 px) avec retour visuel immédiat.
+- **Typographie givrée haute lisibilité** : Titres et pourcentages contrastés visibles sous tous les angles d'éclairage.
+- **Réactivité instantanée** : Gestion locale des états optimistes éliminant tout sentiment de latence réseau.
+
+---
+
+## 📦 Les 6 Composants de la Suite HALO
+
+| Composant | Rôle & Caractéristiques | Guide Détaillé |
+| :--- | :--- | :---: |
+| 🪟 **`custom:halo-cover-card`** | Pilote de volets roulants, jauge fluide, 4 états colorés et moteur asynchrone Zigbee NodOn. | [Consulter le guide](Composant-Halo-Cover-Card) |
+| 💡 **`custom:halo-light-card`** | Tuile d'éclairage 68 px, slider Liquid Glass, détection RGB/Kelvin et cycles rapides. | [Consulter le guide](Composant-Halo-Light-Card) |
+| 🔲 **`custom:halo-button-card`** | Bouton universel (large horizontal ou carré vertical), actions dissociées et sous-boutons. | [Consulter le guide](Composant-Halo-Button-Card) |
+| 📑 **`custom:halo-separator-card`** | Séparateur avec ligne néon, accordéon repliable, grilles et guide des boutons. | [Consulter le guide](Composant-Halo-Separator-Card) |
+| 🎨 **`custom:halo-cover-color-card`** | Matrice 2×2 de personnalisation des 4 teintes d'états de volets avec input_text. | [Consulter le guide](Composant-Halo-Cover-Color-Card) |
+| 🌈 **`custom:halo-palette-card`** | Nuancier interactif 2×8 des 16 teintes officielles HOLM avec sélecteur actif. | [Consulter le guide](Composant-Halo-Palette-Card) |
+
+---
+
+## 🎨 Nuancier Officiel HOLM (16 Teintes)
+
+La suite HALO intègre nativement la palette de couleurs officielle **HOLM** :
+
+| Teinte HOLM | Hexadécimal | Teinte HOLM | Hexadécimal |
+| :--- | :---: | :--- | :---: |
+| **Cyan HOLM** | `#26c6da` | **Corail Pêche** | `#fb923c` |
+| **Bleu Céleste** | `#38bdf8` | **Rose Rubis** | `#f43f5e` |
+| **Saphir Océan** | `#2f86ff` | **Rose Bonbon** | `#f472b6` |
+| **Menthe Givrée** | `#00e5a3` | **Fuchsia Néon** | `#d946ef` |
+| **Émeraude** | `#10b981` | **Améthyste** | `#a855f7` |
+| **Vert Lime** | `#84cc16` | **Violet Nuit** | `#8b5cf6` |
+| **Jaune Soleil** | `#facc15` | **Blanc Glace** | `#e2e8f0` |
+| **Ambre Doré** | `#f59e0b` | **Orange Flamme** | `#ff5a1f` |
+
+<p align="center">
+  <img src="screenshots/22-palette-card-16-shades.png" alt="Nuancier officiel des 16 teintes HOLM" width="85%"/>
 </p>
 
 ---
 
-## 💡 Lighting Suite (`halo-light-card`)
+## 📥 Guide d'Installation
 
-The new **HALO Light Card** delivers a unified, clutter-free lighting tile with dynamic glow, integrated Liquid Glass horizontal slider, and tactile micro-controls:
+### Méthode 1 : Via HACS (Recommandé)
+
+1. Ouvrez l'interface **HACS** dans votre Home Assistant.
+2. Cliquez sur le menu contextuel en haut à droite (**⋮**) et sélectionnez **Dépôts personnalisés** (*Custom repositories*).
+3. Renseignez :
+   - **URL du dépôt** : `https://github.com/MilesTEG1/HALO-Button-Card`
+   - **Catégorie** : `Dashboard` (Tableau de bord)
+4. Cliquez sur **Ajouter**, recherchez **HALO Button Card** dans la liste, puis cliquez sur **Télécharger**.
+5. Rechargez votre navigateur avec `Ctrl + F5` (ou `Cmd + Shift + R` sur macOS).
+
+### Méthode 2 : Installation Manuelle (Ressource Lovelace)
+
+1. Téléchargez la dernière version compilée `halo-button-card.js` depuis la section [Releases](https://github.com/MilesTEG1/HALO-Button-Card/releases).
+2. Déposez le fichier dans le dossier `/config/www/` de votre serveur Home Assistant (accessible via Samba, SSH ou File Editor).
+3. Accédez à **Paramètres ➔ Tableaux de bord ➔ Ressources**.
+4. Cliquez sur **Ajouter une ressource** :
+   - **URL** : `/local/halo-button-card.js?v=1.2.0`
+   - **Type de ressource** : `Module JavaScript`
+5. Sauvegardez et rafraîchissez l'interface.
+
+---
+
+## 🛠️ Configuration & Découverte Visuelle
+
+Tous les composants sont immédiatement disponibles dans le sélecteur de cartes officiel de Home Assistant (*Card Picker*) avec prévisualisation en direct :
 
 <p align="center">
-  <img src="screenshots/11-state-light-on.png" alt="HALO Light Card — State ON" width="75%"/>
+  <img src="screenshots/23-card-picker-discovery-all-cards.png" alt="Sélecteur officiel Lovelace avec la suite complète HALO" width="90%"/>
 </p>
 
-| State | Status | Sample Glow | Preview |
-| :--- | :--- | :---: | :---: |
-| **Allumé (ON)** | Lumineux • `80 %` • `2700 K` | `#26c6da` / RGB réel | <img src="screenshots/11-state-light-on.png" alt="Lumière Allumée" width="280"/> |
-| **Éteint (OFF)** | Éteint | `#64748b` (Sombre) | <img src="screenshots/12-state-light-off.png" alt="Lumière Éteinte" width="280"/> |
-| **Curseur Interactif** | Réglage en direct `0-100 %` | Fluide / Haptique | <img src="screenshots/13-slider-interaction.png" alt="Curseur Interactif" width="280"/> |
+Consultez notre **[Guide de Configuration Graphique UI](Configuration-Graphique-UI)** pour découvrir l'utilisation pas-à-pas des formulaires visuels et de la roue chromatique 2D.
 
 ---
 
-## 🎨 Reactive State Palette (Cover Card)
+## 👥 Auteurs et Co-Ingénierie
 
-| State | Status | Sample Glow | Preview |
-| :--- | :--- | :---: | :---: |
-| **Closed** | Position `0%` | `#e2e8f0` | <img src="screenshots/02-state-closed.png" alt="Volet Fermé" width="240"/> |
-| **Open** | Position `100%` | `#6ad2e6` | <img src="screenshots/03-state-open.png" alt="Volet Ouvert" width="240"/> |
-| **Partial** | Position `1% - 99%` | `#d4fb78` | <img src="screenshots/04-state-partial.png" alt="Volet Partiel" width="240"/> |
-| **Moving** | Traveling up / down | `#f59e0b` | <img src="screenshots/05-state-moving.png" alt="Volet en Mouvement" width="240"/> |
-
----
-
-## 📑 Wiki Documentation Index
-
-1. [Architecture & Moteur d'Éclairage Unifié](Light-Card-Engine.md)
-   - Prise en charge des ampoules dimmables, RGB et température Kelvin.
-   - Conversion Planckienne Kelvin $\rightarrow$ RGB et curseur tactile Liquid Glass Pointer Events.
-2. [Architecture & Algorithme Asynchrone de Course](Architecture-and-Shutter-Engine.md)
-   - Comment fonctionne l'algorithme `_voletHelper` pour les micromodules Zigbee (NodOn SIN-4-RS-20).
-   - Gestion des temps de grâce, de la gigue de trames et de la fin de course déterministe.
-3. [Moteur de Thèmes en Cascade](Cascading-Theme-Engine.md)
-   - Résolution descendante des couleurs (Carte $\rightarrow$ Vue $\rightarrow$ Dashboard $\rightarrow$ Palette HOLM par défaut).
-   - Utilisation sans aucun helper (`input_select`) obligatoire pour une distribution HACS simplifiée.
-4. [Architecture en DOM Persistant](Persistent-DOM-Architecture.md)
-   - Explication de l'élimination des clignotements et fiabilisation des clics à 100 %.
-   - Différence avec les composants standard basés sur `innerHTML`.
-5. [Guide de Configuration No-YAML](Visual-UI-Configuration.md)
-   - Découverte native dans le sélecteur de cartes (`window.customCards`).
-   - Utilisation des éditeurs `<ha-form>` pour volets, éclairages et séparateurs.
-
----
-
-## 👥 Co-Engineering Attribution
-
-- 👤 **Architect & Lead**: **Pierrick (MilesTEG1)** — Vision, UI/UX HOLM Liquid Glass, banc d'essai réel.
-- 🤖 **Co-Engineering**: **IDA / Antigravity Agent (Google DeepMind)** — TypeScript architecture, high-performance DOM engine, Zigbee NodOn algorithms.
+- 👤 **Architecte & Lead Design** : **Pierrick (MilesTEG1)** — Vision produit, Design System HOLM, validation matérielle et ergonomie tactile.
+- 🤖 **Co-Ingénieur DevOps & Frontend** : **IDA / Agent Antigravity (Google DeepMind)** — Architecture Web Components TypeScript, moteur de DOM persistant et algorithmes asynchrones.
