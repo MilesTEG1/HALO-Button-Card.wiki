@@ -4,7 +4,7 @@
 
 # 🏠 Welcome to the HALO Button Card Wiki
 
-**HALO Button Card** is a turnkey, open-source Lovelace card suite for [Home Assistant](https://www.home-assistant.io/). Built according to the high-standard principles of the **HOLM Design System (*Liquid Glass*)**, it blends frosted glassmorphism aesthetics with dynamic, state-reactive specular luminous borders (**HALO**).
+**HALO Button Card** is a turnkey, open-source Lovelace card suite for [Home Assistant](https://www.home-assistant.io/). Built according to the high-standard principles of the **HALO Design System (*Liquid Glass*)**, it blends frosted glassmorphism aesthetics with dynamic, state-reactive specular luminous borders (**HALO**).
 
 <p align="center">
   <img src="screenshots/01-hero-dashboard-volets.png" alt="HALO Button Card — Liquid Glass Dashboard" width="100%"/>
@@ -12,7 +12,7 @@
 
 ---
 
-## 💎 Visual Philosophy & HOLM Principles
+## 💎 Visual Philosophy & HALO Principles
 
 The HALO suite is engineered around 5 core design pillars:
 
@@ -64,17 +64,17 @@ Designed from the ground up for smooth touch interactions on smartphones, tablet
 | 🔲 **`custom:halo-button-card`** | Universal button (horizontal wide or vertical ambient square), split touch actions, and sub-buttons. | [View Guide](Component-Halo-Button-Card) |
 | 📑 **`custom:halo-separator-card`** | Section divider with neon trace, collapsible accordion, grids, and customizable button guide. | [View Guide](Component-Halo-Separator-Card) |
 | 🎨 **`custom:halo-cover-color-card`** | Turnkey 2×2 matrix to customize cover state colors linked to input_text helpers. | [View Guide](Component-Halo-Cover-Color-Card) |
-| 🌈 **`custom:halo-palette-card`** | Interactive 2×8 swatch grid featuring the 16 official HOLM shades with active indicator. | [View Guide](Component-Halo-Palette-Card) |
+| 🌈 **`custom:halo-palette-card`** | Interactive 2×8 swatch grid featuring the 16 official HALO shades with active indicator. | [View Guide](Component-Halo-Palette-Card) |
 
 ---
 
-## 🎨 Official HOLM Color Palette (16 Shades)
+## 🎨 Official HALO Color Palette (16 Shades)
 
-HALO cards natively embed the official **HOLM** color palette:
+HALO cards natively embed the official **HALO** color palette:
 
-| HOLM Shade | Hex Code | HOLM Shade | Hex Code |
+| HALO Shade | Hex Code | HALO Shade | Hex Code |
 | :--- | :---: | :--- | :---: |
-| **Cyan HOLM** | `#26c6da` | **Corail Pêche** | `#fb923c` |
+| **Cyan** | `#26c6da` | **Corail Pêche** | `#fb923c` |
 | **Bleu Céleste** | `#38bdf8` | **Rose Rubis** | `#f43f5e` |
 | **Saphir Océan** | `#2f86ff` | **Rose Bonbon** | `#f472b6` |
 | **Menthe Givrée** | `#00e5a3` | **Fuchsia Néon** | `#d946ef` |
@@ -84,7 +84,7 @@ HALO cards natively embed the official **HOLM** color palette:
 | **Ambre Doré** | `#f59e0b` | **Orange Flamme** | `#ff5a1f` |
 
 <p align="center">
-  <img src="screenshots/22-palette-card-16-shades.png" alt="Official HOLM 16-shade palette" width="85%"/>
+  <img src="screenshots/22-palette-card-16-shades.png" alt="Official HALO 16-shade palette" width="85%"/>
 </p>
 
 ---
@@ -127,5 +127,11 @@ Check out our **[Visual UI Configuration Guide](Visual-UI-Configuration)** to le
 
 ## 👥 Authors & Co-Engineering
 
-- 👤 **Architect & Lead Designer**: **Pierrick (MilesTEG1)** — Product vision, HOLM design system, hardware field testing, and tactile ergonomics.
+- 👤 **Architect & Lead Designer**: **Pierrick (MilesTEG1)** — Product vision, HALO design system, hardware field testing, and tactile ergonomics.
 - 🤖 **DevOps & Frontend Co-Engineer**: **IDA / Antigravity Agent (Google DeepMind)** — TypeScript Web Components architecture, Persistent DOM rendering engine, and asynchronous algorithms.
+
+### 🙏 Acknowledgments & Inspirations
+
+Special thanks to the projects that inspired the initial concept of this card suite:
+- **[Kaaribou](https://github.com/kaaribou)** and his **HOLM** cards for the initial *Liquid Glass* visual inspiration, dark glassmorphism aesthetics, and glowing accents.
+- **[RomRider](https://github.com/custom-cards/button-card)** and the iconic **[`custom:button-card`](https://github.com/custom-cards/button-card)**, which served as our original prototyping foundation before re-engineering the entire suite into standalone native TypeScript Web Components.

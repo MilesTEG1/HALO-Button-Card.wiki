@@ -30,7 +30,7 @@ Each physical shutter state activates a distinctive 3-layer glowing border:
 | State | Position | Glowing Halo | Visual Preview |
 | :--- | :---: | :---: | :---: |
 | **Closed** | `0 %` | `#e2e8f0` (Ice White / Ivory) | <img src="screenshots/02-state-closed.png" alt="Shutter Closed" width="300"/> |
-| **Open** | `100 %` | `#6ad2e6` (Cyan HOLM) | <img src="screenshots/03-state-open.png" alt="Shutter Open" width="300"/> |
+| **Open** | `100 %` | `#6ad2e6` (Cyan) | <img src="screenshots/03-state-open.png" alt="Shutter Open" width="300"/> |
 | **Partial** | `1 % to 99 %` | `#d4fb78` (Lime Green / Celestial) | <img src="screenshots/04-state-partial.png" alt="Shutter Partial" width="300"/> |
 | **Moving** | Travel in progress | `#f59e0b` (Golden Amber) | <img src="screenshots/05-state-moving.png" alt="Shutter Moving" width="300"/> |
 
@@ -62,8 +62,8 @@ The built-in `_voletHelper` singleton resolves this cleanly:
 | `entity` | `string` | **Required** | Target cover entity (`cover.*`) or group. |
 | `name` | `string` | *friendly_name* | Custom display title on the card. |
 | `icon` | `string` | *auto* | Custom MDI icon (e.g. `mdi:window-shutter`). |
-| `color_closed` | `string` | `#FFB69C` | Halo color when position is 0% (Hex or HOLM shade). |
-| `color_open` | `string` | `#96E1FF` | Halo color when position is 100% (Hex or HOLM shade). |
+| `color_closed` | `string` | `#FFB69C` | Halo color when position is 0% (Hex or HALO shade). |
+| `color_open` | `string` | `#96E1FF` | Halo color when position is 100% (Hex or HALO shade). |
 | `color_partial` | `string` | `#38bdf8` | Halo color for intermediate positions (1-99%). |
 | `color_moving` | `string` | `#f59e0b` | Halo color while physical movement is active. |
 | `border_width` | `number` | `1` | Border halo thickness in pixels. |
@@ -84,13 +84,13 @@ entity: cover.living_room_shutter
 name: Living Room Shutter
 ```
 
-### 2. Custom HOLM 4-State Palette
+### 2. Custom HALO 4-State Palette
 ```yaml
 type: custom:halo-cover-card
 entity: cover.bedroom_shutter
 name: Master Bedroom
 color_closed: '#e2e8f0'      # Ice White
-color_open: '#26c6da'        # Cyan HOLM
+color_open: '#26c6da'        # Cyan
 color_partial: '#84cc16'     # Lime Green
 color_moving: '#ff5a1f'      # Flame Orange
 ```

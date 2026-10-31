@@ -46,7 +46,7 @@ ha-card.halo-light-card {
 ### Éléments constitutifs :
 - **`main_icon` (gauche, 44x44 px, r: 12 px)** :
   - Icône luminaire principale (défaut : `mdi:lightbulb` ou icône d'entité).
-  - Teintée selon la couleur du thème HOLM ou la couleur réelle de l'ampoule avec halo spéculaire en état allumé.
+  - Teintée selon la couleur du thème HALO ou la couleur réelle de l'ampoule avec halo spéculaire en état allumé.
   - Clic court : bascule On / Off immédiate (`light.toggle`).
   - Clic long : ouverture du panneau de détails natif (`hass-more-info`).
 - **`n` (Nom)** :

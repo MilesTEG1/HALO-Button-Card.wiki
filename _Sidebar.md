@@ -37,5 +37,5 @@
 
 ---
 <p align="center">
-  <small>HALO Button Card v1.2.x<br/>Design System HOLM</small>
+  <small>HALO Button Card v1.2.x<br/>Design System HALO</small>
 </p>

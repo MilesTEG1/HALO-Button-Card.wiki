@@ -14,7 +14,7 @@ The **Halo Separator Card** cleanly structures Home Assistant dashboards by dema
 
 ## ✨ Key Features
 
-- 🌟 **Continuous Neon Gradient Trace**: Delicate glowing line in your chosen HOLM shade providing depth and visual hierarchy.
+- 🌟 **Continuous Neon Gradient Trace**: Delicate glowing line in your chosen HALO shade providing depth and visual hierarchy.
 - 🗂️ **Collapsible Accordion Section (`collapsible`)**: Interactive pill button (*Hide ⌃* / *Show ⌄*) allowing users to fold or expand auxiliary content, legends, or instructions.
 - 🎛️ **State Persistence (`toggle_entity`)**: Optional binding to an `input_boolean` to persist folded/expanded states across screen refreshes.
 - 📐 **Modular Internal Grid (1, 2, or 3 Columns)**: Responsive layout for nested content.
@@ -39,7 +39,7 @@ The **Halo Separator Card** cleanly structures Home Assistant dashboards by dema
 | `type` | `string` | **Required** | Must be `custom:halo-separator-card`. |
 | `name` / `title` | `string` | `Section` | Section title in semi-bold frosted white. |
 | `icon` | `string` | `mdi:bookmark` | Material Design Icon (MDI). |
-| `color` | `string` | `#26c6da` | Neon trace and icon accent color (Hex or HOLM shade). |
+| `color` | `string` | `#26c6da` | Neon trace and icon accent color (Hex or HALO shade). |
 | `theme_entity` | `string` | *optional* | `input_select` helper driving dynamic view color. |
 | `collapsible` | `boolean` | `false` | Enables collapsible accordion drawer with pill toggle button. |
 | `initial_collapsed`| `boolean` | `false` | When `true`, accordion starts in folded state. |
@@ -59,7 +59,7 @@ The **Halo Separator Card** cleanly structures Home Assistant dashboards by dema
 type: custom:halo-separator-card
 name: Ground Floor
 icon: mdi:home-floor-0
-color: Cyan HOLM # or #26c6da
+color: Cyan # or #26c6da
 ```
 
 ### 2. Collapsible Section with State Persistence
