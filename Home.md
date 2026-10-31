@@ -4,7 +4,7 @@
 
 # 🏠 Bienvenue sur le Wiki de HALO Button Card
 
-**HALO Button Card** est une suite complète de cartes Lovelace clé en main et open-source pour [Home Assistant](https://www.home-assistant.io/). Conçue selon les standards d'excellence du **Design System HOLM (*Liquid Glass*)**, elle allie le raffinement du glassmorphism translucide à des bordures lumineuses dynamiques réactives à l'état physique de vos équipements domotiques (**HALO**).
+**HALO Button Card** est une suite complète de cartes Lovelace clé en main et open-source pour [Home Assistant](https://www.home-assistant.io/). Conçue selon les standards d'excellence du **Design System HALO (*Liquid Glass*)**, elle allie le raffinement du glassmorphism translucide à des bordures lumineuses dynamiques réactives à l'état physique de vos équipements domotiques (**HALO**).
 
 <p align="center">
   <img src="screenshots/01-hero-dashboard-volets.png" alt="HALO Button Card — Tableau de bord Liquid Glass" width="100%"/>
@@ -12,7 +12,7 @@
 
 ---
 
-## 💎 Principes Visuels & Philosophie HOLM
+## 💎 Principes Visuels & Philosophie HALO
 
 La suite HALO s'articule autour de 5 piliers fondamentaux :
 
@@ -64,17 +64,17 @@ Conçue dès l'origine pour une manipulation intuitive sur smartphone, tablette 
 | 🔲 **`custom:halo-button-card`** | Bouton universel (large horizontal ou carré vertical), actions dissociées et sous-boutons. | [Consulter le guide](Composant-Halo-Button-Card) |
 | 📑 **`custom:halo-separator-card`** | Séparateur avec ligne néon, accordéon repliable, grilles et guide des boutons. | [Consulter le guide](Composant-Halo-Separator-Card) |
 | 🎨 **`custom:halo-cover-color-card`** | Matrice 2×2 de personnalisation des 4 teintes d'états de volets avec input_text. | [Consulter le guide](Composant-Halo-Cover-Color-Card) |
-| 🌈 **`custom:halo-palette-card`** | Nuancier interactif 2×8 des 16 teintes officielles HOLM avec sélecteur actif. | [Consulter le guide](Composant-Halo-Palette-Card) |
+| 🌈 **`custom:halo-palette-card`** | Nuancier interactif 2×8 des 16 teintes officielles HALO avec sélecteur actif. | [Consulter le guide](Composant-Halo-Palette-Card) |
 
 ---
 
-## 🎨 Nuancier Officiel HOLM (16 Teintes)
+## 🎨 Nuancier Officiel HALO (16 Teintes)
 
-La suite HALO intègre nativement la palette de couleurs officielle **HOLM** :
+La suite HALO intègre nativement la palette de couleurs officielle **HALO** :
 
-| Teinte HOLM | Hexadécimal | Teinte HOLM | Hexadécimal |
+| Teinte HALO | Hexadécimal | Teinte HALO | Hexadécimal |
 | :--- | :---: | :--- | :---: |
-| **Cyan HOLM** | `#26c6da` | **Corail Pêche** | `#fb923c` |
+| **Cyan** | `#26c6da` | **Corail Pêche** | `#fb923c` |
 | **Bleu Céleste** | `#38bdf8` | **Rose Rubis** | `#f43f5e` |
 | **Saphir Océan** | `#2f86ff` | **Rose Bonbon** | `#f472b6` |
 | **Menthe Givrée** | `#00e5a3` | **Fuchsia Néon** | `#d946ef` |
@@ -84,7 +84,7 @@ La suite HALO intègre nativement la palette de couleurs officielle **HOLM** :
 | **Ambre Doré** | `#f59e0b` | **Orange Flamme** | `#ff5a1f` |
 
 <p align="center">
-  <img src="screenshots/22-palette-card-16-shades.png" alt="Nuancier officiel des 16 teintes HOLM" width="85%"/>
+  <img src="screenshots/22-palette-card-16-shades.png" alt="Nuancier officiel des 16 teintes HALO" width="85%"/>
 </p>
 
 ---
@@ -127,5 +127,11 @@ Consultez notre **[Guide de Configuration Graphique UI](Configuration-Graphique-
 
 ## 👥 Auteurs et Co-Ingénierie
 
-- 👤 **Architecte & Lead Design** : **Pierrick (MilesTEG1)** — Vision produit, Design System HOLM, validation matérielle et ergonomie tactile.
+- 👤 **Architecte & Lead Design** : **Pierrick (MilesTEG1)** — Vision produit, Design System HALO, validation matérielle et ergonomie tactile.
 - 🤖 **Co-Ingénieur DevOps & Frontend** : **IDA / Agent Antigravity (Google DeepMind)** — Architecture Web Components TypeScript, moteur de DOM persistant et algorithmes asynchrones.
+
+### 🙏 Inspirations et Remerciements
+
+Nous tenons à saluer la paternité des idées ayant inspiré la genèse de cette suite :
+- **[Kaaribou](https://github.com/kaaribou)** et ses cartes **HOLM** pour l'inspiration esthétique initiale (*Liquid Glass*, glassmorphism sombre et halos lumineux).
+- **[RomRider](https://github.com/custom-cards/button-card)** et l'incontournable **[`custom:button-card`](https://github.com/custom-cards/button-card)**, qui a servi de socle de prototypage initial avant la réécriture intégrale de nos cartes en Web Components TypeScript natifs autonomes.

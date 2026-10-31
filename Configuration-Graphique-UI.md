@@ -25,7 +25,7 @@ Lorsque vous cliquez sur **Ajouter une carte** dans n'importe quel tableau de bo
 - **`HALO Button Card`** : Bouton universel en disposition horizontale ou verticale d'ambiance.
 - **`HALO Separator Card`** : Séparateur épuré de sections avec ligne néon et accordéon repliable.
 - **`HALO Cover Color Card`** : Matrice 2×2 de configuration des 4 teintes d'états des volets.
-- **`HALO Palette Card`** : Nuancier interactif 2×8 des 16 teintes officielles HOLM.
+- **`HALO Palette Card`** : Nuancier interactif 2×8 des 16 teintes officielles HALO.
 
 <p align="center">
   <img src="screenshots/09-card-picker-discovery.png" alt="Découverte des cartes HALO dans Lovelace" width="90%"/>

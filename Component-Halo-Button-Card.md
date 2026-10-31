@@ -45,7 +45,7 @@ The **Halo Button Card** is the universal, multi-purpose tile of the HALO suite.
 | `icon` | `string` | `mdi:gesture-tap-button` | Material Design Icon (MDI). |
 | `layout` | `string` | `horizontal` | Layout style: `horizontal` or `vertical`. |
 | `text_align` | `string` | *auto* | Text alignment: `left`, `center`, or `right`. |
-| `color` / `halo_color`| `string` | *theme color* | Border halo and icon color (Hex or HOLM shade). |
+| `color` / `halo_color`| `string` | *theme color* | Border halo and icon color (Hex or HALO shade). |
 | `entity` | `string` | *optional* | Linked Home Assistant entity for state tracking or toggle. |
 | `theme_entity` | `string` | *optional* | `input_select` helper for dynamic theme sync. |
 | `tap_action` | `object` | *toggle* | Tap action on the card body. |
@@ -84,7 +84,7 @@ type: custom:halo-button-card
 name: Cinema Mode
 label: Living Room (40% • 2200K)
 icon: mdi:movie-open
-color: Cyan HOLM
+color: Cyan
 layout: vertical
 tap_action:
   action: call-service

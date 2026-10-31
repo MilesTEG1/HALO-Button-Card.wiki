@@ -71,13 +71,13 @@ use_light_color: true
 show_slider: true
 ```
 
-### 2. Fixed HOLM Accent Color
+### 2. Fixed HALO Accent Color
 ```yaml
 type: custom:halo-light-card
 entity: light.hallway_sconce
 name: Hallway Sconce
 use_light_color: false
-color_on: '#26c6da'          # Cyan HOLM
+color_on: '#26c6da'          # Cyan
 show_temp_btn: false         # Non-Kelvin white bulb
 ```
 

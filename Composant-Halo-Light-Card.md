@@ -71,13 +71,13 @@ use_light_color: true
 show_slider: true
 ```
 
-### 2. Configuration Épurée avec Teinte HOLM Fixe
+### 2. Configuration Épurée avec Teinte HALO Fixe
 ```yaml
 type: custom:halo-light-card
 entity: light.applique_couloir
 name: Applique Couloir
 use_light_color: false
-color_on: '#26c6da'          # Cyan HOLM
+color_on: '#26c6da'          # Cyan
 show_temp_btn: false         # Ampoule blanche fixe (non Kelvin)
 ```
 

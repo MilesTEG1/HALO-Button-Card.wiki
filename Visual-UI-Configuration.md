@@ -24,7 +24,7 @@ When clicking **Add Card** in any Lovelace dashboard, HALO cards appear immediat
 - **`HALO Button Card`**: Universal multi-purpose button in horizontal or vertical layouts.
 - **`HALO Separator Card`**: Sleek section divider with neon trace and collapsible accordion.
 - **`HALO Cover Color Card`**: Turnkey 2×2 matrix to configure 4 shutter state colors.
-- **`HALO Palette Card`**: Interactive 2×8 swatch grid for the 16 official HOLM shades.
+- **`HALO Palette Card`**: Interactive 2×8 swatch grid for the 16 official HALO shades.
 
 <p align="center">
   <img src="screenshots/09-card-picker-discovery.png" alt="HALO Card Discovery in Lovelace" width="90%"/>
@@ -92,7 +92,7 @@ The visual editor for **HALO Light Card** centralizes all ergonomic switches in 
 </p>
 
 - **Interactive MDI Icon Lookup**: Instant icon preview as you search.
-- **Neon Color Selection**: Pick the gradient accent line color via 2D wheel or HOLM presets.
+- **Neon Color Selection**: Pick the gradient accent line color via 2D wheel or HALO presets.
 - **Accordion Configuration**: Toggle collapsible drawer mode, set button labels (*Hide* / *Show*), and bind an `input_boolean` helper.
 
 ---

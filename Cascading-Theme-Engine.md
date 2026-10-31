@@ -17,19 +17,19 @@ flowchart TD
     A["1. Définition explicite sur la carte (Propriété 'color')"] -->|Renseignée| Z["Application de la Couleur"]
     A -->|Absente| B["2. Entité locale spécifiée (theme_entity)"]
     B -->|Renseignée & valide| Z
-    B -->|Absente| C["3. Détection automatique des helpers globaux HOLM existants"]
+    B -->|Absente| C["3. Détection automatique des helpers globaux HALO existants"]
     C -->|Trouvée| Z
-    C -->|Aucun helper présent| D["4. Palette nominale embarquée (Cyan HOLM #26c6da)"]
+    C -->|Aucun helper présent| D["4. Palette nominale embarquée (Cyan #26c6da)"]
     D --> Z
 ```
 
-### Palette HOLM Intégrée en Standard
+### Palette HALO Intégrée en Standard
 
-La suite HALO embarque nativement les 16 nuances emblématiques de la charte graphique HOLM :
+La suite HALO embarque nativement les 16 nuances emblématiques de la charte graphique HALO :
 
-| Nom HOLM | Code Hex |
+| Nom HALO | Code Hex |
 | :--- | :---: |
-| **Cyan HOLM** | `#26c6da` |
+| **Cyan** | `#26c6da` |
 | **Bleu Céleste** | `#38bdf8` |
 | **Saphir Océan** | `#2f86ff` |
 | **Menthe Givrée** | `#00e5a3` |

@@ -4,17 +4,17 @@
 
 # 🌈 Composant : Halo Palette Card (`custom:halo-palette-card`)
 
-La carte **Halo Palette Card** est le nuancier interactif officiel de la suite HALO. Conçue sous forme de grille tactile Liquid Glass, elle permet de visualiser les 16 teintes emblématiques du Design System **HOLM** et de commuter instantanément l'ambiance colorée d'un tableau de bord d'un simple toucher.
+La carte **Halo Palette Card** est le nuancier interactif officiel de la suite HALO. Conçue sous forme de grille tactile Liquid Glass, elle permet de visualiser les 16 teintes emblématiques du Design System **HALO** et de commuter instantanément l'ambiance colorée d'un tableau de bord d'un simple toucher.
 
 <p align="center">
-  <img src="screenshots/22-palette-card-16-shades.png" alt="Halo Palette Card — Nuancier des 16 teintes HOLM" width="85%"/>
+  <img src="screenshots/22-palette-card-16-shades.png" alt="Halo Palette Card — Nuancier des 16 teintes HALO" width="85%"/>
 </p>
 
 ---
 
 ## ✨ Caractéristiques Majeures
 
-- 🎨 **Nuancier Intégral des 16 Teintes HOLM** : Présentation ordonnée des teintes officielles (du Cyan HOLM au Blanc Glace) avec pastilles lumineuses et codes hexadécimaux.
+- 🎨 **Nuancier Intégral des 16 Teintes HALO** : Présentation ordonnée des teintes officielles (du Cyan au Blanc Glace) avec pastilles lumineuses et codes hexadécimaux.
 - 📐 **Grille Tactile Responsive (2 Colonnes × 8 Lignes)** : Format compact et parfaitement proportionné pour s'intégrer harmonieusement dans une vue de configuration ou un panneau latéral.
 - 🔗 **Pilotage Dynamique d'un `input_select`** : Synchronisation bidirectionnelle native avec vos helpers de thèmes Home Assistant (`input_select.couleur_theme_*`).
 - ✔️ **Indicateur de Sélection Active** : Affichage d'un badge de validation (coche givrée ✓) et halo amplifié sur la teinte actuellement active.
@@ -24,9 +24,9 @@ La carte **Halo Palette Card** est le nuancier interactif officiel de la suite H
 
 ## 🎨 Récapitulatif des 16 Teintes Embarquées
 
-| Teinte HOLM | Code Hexadécimal | Famille Chromatique |
+| Teinte HALO | Code Hexadécimal | Famille Chromatique |
 | :--- | :---: | :--- |
-| **Cyan HOLM** | `#26c6da` | Bleu lagon signature |
+| **Cyan** | `#26c6da` | Bleu lagon signature |
 | **Bleu Céleste** | `#38bdf8` | Bleu azur lumineux |
 | **Saphir Océan** | `#2f86ff` | Bleu roi profond |
 | **Menthe Givrée** | `#00e5a3` | Vert menthe arctique |
@@ -51,7 +51,7 @@ La carte **Halo Palette Card** est le nuancier interactif officiel de la suite H
 | :--- | :---: | :---: | :--- |
 | `type` | `string` | **Obligatoire** | Doit être `custom:halo-palette-card`. |
 | `entity` | `string` | **Obligatoire** | `entity_id` de l'helper `input_select` pilotant le thème. |
-| `title` | `string` | `Nuancier HOLM` | Titre optionnel d'en-tête de la carte. |
+| `title` | `string` | `Nuancier HALO` | Titre optionnel d'en-tête de la carte. |
 | `icon` | `string` | `mdi:palette-swatch` | Icône d'en-tête. |
 | `columns` | `number` | `2` | Nombre de colonnes de la grille (généralement 2). |
 

@@ -22,7 +22,7 @@ La carte **Halo Button Card** est le bouton polyvalent universel de la suite HAL
   - Action indépendante exclusive sur le **bouton d'icône carré** (`icon_tap_action`), permettant par exemple de basculer l'état (*toggle*) sur l'icône tout en ouvrant une modale (*more-info*) au clic sur le texte.
 - 🎛️ **Sous-Boutons Intégrés (`sub_buttons`)** : Intégration de micro-boutons secondaires avec badges, icônes et actions dédiées directement à l'intérieur de la tuile.
 - ⚠️ **Boîtes de Confirmation Natives** : Prise en charge des fenêtres d'avertissement de sécurité (ex. confirmation avant extinction générale).
-- 🎨 **Éditeur Graphique Complet** : Prise en charge intégrale de `<ha-form>` avec sélecteur de layout, champs d'actions et choix de teintes HOLM.
+- 🎨 **Éditeur Graphique Complet** : Prise en charge intégrale de `<ha-form>` avec sélecteur de layout, champs d'actions et choix de teintes HALO.
 
 ---
 
@@ -45,7 +45,7 @@ La carte **Halo Button Card** est le bouton polyvalent universel de la suite HAL
 | `icon` | `string` | `mdi:gesture-tap-button` | Icône Material Design Icons (MDI). |
 | `layout` | `string` | `horizontal` | Disposition : `horizontal` ou `vertical`. |
 | `text_align` | `string` | *auto* | Alignement du texte : `left`, `center` ou `right`. |
-| `color` / `halo_color`| `string` | *couleur thème* | Couleur du halo spéculaire et de l'icône (Hex ou nom HOLM). |
+| `color` / `halo_color`| `string` | *couleur thème* | Couleur du halo spéculaire et de l'icône (Hex ou nom HALO). |
 | `entity` | `string` | *optionnel* | Entité Home Assistant liée (pour suivi d'état ou bascule). |
 | `theme_entity` | `string` | *optionnel* | Entité `input_select` pour synchronisation de palette de vue. |
 | `tap_action` | `object` | *toggle* | Action au clic simple sur le corps de la carte. |
@@ -84,7 +84,7 @@ type: custom:halo-button-card
 name: Ambiance Cinéma
 label: Salon TV (40% • 2200K)
 icon: mdi:movie-open
-color: Cyan HOLM
+color: Cyan
 layout: vertical
 tap_action:
   action: call-service

@@ -14,7 +14,7 @@ La carte **Halo Separator Card** structure visuellement vos tableaux de bord Hom
 
 ## ✨ Caractéristiques Majeures
 
-- 🌟 **Ligne Néon Dégradée Continue** : Trait lumineux fin s'étirant avec élégance dans la teinte HOLM choisie, apportant du relief et de la hiérarchie visuelle.
+- 🌟 **Ligne Néon Dégradée Continue** : Trait lumineux fin s'étirant avec élégance dans la teinte HALO choisie, apportant du relief et de la hiérarchie visuelle.
 - 🗂️ **Volet Repliable Accordéon (`collapsible`)** : Bouton pilule interactif (*Masquer ⌃* / *Afficher ⌄*) permettant d'escamoter ou de déployer des blocs d'informations, des légendes ou des guides d'usage.
 - 🎛️ **Synchronisation d'État (`toggle_entity`)** : Liaison optionnelle avec un `input_boolean` pour mémoriser l'état ouvert/fermé de l'accordéon à travers les rechargements d'écran.
 - 📐 **Grille Modulaire Interne (1, 2 ou 3 Colonnes)** : Agencement responsive des contenus secondaires intégrés.
@@ -39,7 +39,7 @@ La carte **Halo Separator Card** structure visuellement vos tableaux de bord Hom
 | `type` | `string` | **Obligatoire** | Doit être `custom:halo-separator-card`. |
 | `name` / `title` | `string` | `Section` | Titre textuel de la section affiché en blanc givré semi-gras. |
 | `icon` | `string` | `mdi:bookmark` | Icône Material Design Icons (MDI). |
-| `color` | `string` | `#26c6da` | Couleur de la ligne néon et de l'icône (Hex ou nom HOLM). |
+| `color` | `string` | `#26c6da` | Couleur de la ligne néon et de l'icône (Hex ou nom HALO). |
 | `theme_entity` | `string` | *optionnel* | `input_select` pilotant dynamiquement la teinte de la ligne. |
 | `collapsible` | `boolean` | `false` | Active le volet repliable accordéon avec bouton pilule. |
 | `initial_collapsed`| `boolean` | `false` | Si `true`, le volet démarre en position repliée. |
@@ -59,7 +59,7 @@ La carte **Halo Separator Card** structure visuellement vos tableaux de bord Hom
 type: custom:halo-separator-card
 name: Rez-de-Chaussée
 icon: mdi:home-floor-0
-color: Cyan HOLM # ou #26c6da
+color: Cyan # ou #26c6da
 ```
 
 ### 2. Séparateur avec Accordéon et Persistance d'État

@@ -30,7 +30,7 @@ Chaque état physique de l'ouvrant active un halo lumineux distinctif en trois c
 | État | Position | Halo Lumineux | Rendu Visuel |
 | :--- | :---: | :---: | :---: |
 | **Fermé** | `0 %` | `#e2e8f0` (Blanc Glace / Ivoire) | <img src="screenshots/02-state-closed.png" alt="Volet Fermé" width="300"/> |
-| **Ouvert** | `100 %` | `#6ad2e6` (Cyan HOLM) | <img src="screenshots/03-state-open.png" alt="Volet Ouvert" width="300"/> |
+| **Ouvert** | `100 %` | `#6ad2e6` (Cyan) | <img src="screenshots/03-state-open.png" alt="Volet Ouvert" width="300"/> |
 | **Partiel** | `1 % à 99 %` | `#d4fb78` (Vert Lime / Céleste) | <img src="screenshots/04-state-partial.png" alt="Volet Partiel" width="300"/> |
 | **En mouvement** | Course en cours | `#f59e0b` (Ambre Doré) | <img src="screenshots/05-state-moving.png" alt="Volet en Mouvement" width="300"/> |
 
@@ -64,8 +64,8 @@ Bien que configurable à 100 % via l'éditeur graphique, la carte accepte les op
 | `entity` | `string` | **Obligatoire** | `entity_id` du volet (`cover.*`) ou du groupe de volets. |
 | `name` | `string` | *friendly_name* | Nom d'affichage personnalisé sur la tuile. |
 | `icon` | `string` | *auto* | Icône MDI personnalisée (ex. `mdi:window-shutter`). |
-| `color_closed` | `string` | `#FFB69C` | Couleur du halo lorsque le volet est à 0 % (Hex ou nom HOLM). |
-| `color_open` | `string` | `#96E1FF` | Couleur du halo lorsque le volet est à 100 % (Hex ou nom HOLM). |
+| `color_closed` | `string` | `#FFB69C` | Couleur du halo lorsque le volet est à 0 % (Hex ou nom HALO). |
+| `color_open` | `string` | `#96E1FF` | Couleur du halo lorsque le volet est à 100 % (Hex ou nom HALO). |
 | `color_partial` | `string` | `#38bdf8` | Couleur du halo en position intermédiaire (1-99 %). |
 | `color_moving` | `string` | `#f59e0b` | Couleur du halo lorsque le volet est en déplacement physique. |
 | `border_width` | `number` | `1` | Épaisseur du halo spéculaire en pixels. |
@@ -86,13 +86,13 @@ entity: cover.volet_roulant_salon
 name: Baie Vitrée Salon
 ```
 
-### 2. Personnalisation des 4 Couleurs avec Teintes HOLM
+### 2. Personnalisation des 4 Couleurs avec Teintes HALO
 ```yaml
 type: custom:halo-cover-card
 entity: cover.volet_chambre_parentale
 name: Chambre Parents
 color_closed: '#e2e8f0'      # Blanc Glace
-color_open: '#26c6da'        # Cyan HOLM
+color_open: '#26c6da'        # Cyan
 color_partial: '#84cc16'     # Vert Lime
 color_moving: '#ff5a1f'      # Orange Flamme
 ```
